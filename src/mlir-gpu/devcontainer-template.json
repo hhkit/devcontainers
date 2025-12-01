@@ -1,0 +1,11 @@
+{
+    "id": "mlir-gpu",
+    "version": "1.0.0",
+    "name": "MLIR (GPU)",
+    "description": "Launches an MLIR devenvironment with CUDA and Vulkan support",
+    "documentationURL": "https://github.com/hhkit/devcontainers/tree/main/src/mlir-gpu",
+    "licenseURL": "https://github.com/hhkit/devcontainers/blob/main/LICENSE",
+    "platforms": [
+        "Any"
+    ]
+}
